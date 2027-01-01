@@ -103,7 +103,8 @@ terraform/
             ├── main.tf        ← hosted zone + A record
             ├── variables.tf
             └── outputs.tf
-```text
+```
+
 ### Bootstrap: Remote State
 
 - S3 bucket for Terraform state with versioning enabled
