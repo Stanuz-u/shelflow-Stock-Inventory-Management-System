@@ -1,5 +1,5 @@
 
-### End-to-End AWS Infrastructure, CI/CD, Monitoring & Troubleshooting
+# End-to-End AWS Infrastructure, CI/CD, Monitoring & Troubleshooting
 
 
 ## Overview
@@ -35,6 +35,8 @@ This project is made up of three repositories:
 6. **Database:** stores and retrieves persistent inventory data
 
 # Frontend and backend file structure
+
+```text
 shelflow-frontend/
 ├── README.md
 ├── Dockerfile
@@ -51,6 +53,7 @@ shelflow-backend/
 ├── Shelflow.Api.csproj
 ├── Program.cs
 └── Controllers/
+```
 
 ## AWS Infrastructure with Terraform
 
@@ -60,6 +63,7 @@ Infrastructure is provisioned in `eu-north-1` and split into two folders: `boots
 
 **File structure terraform**
 
+```text
 terraform/
 │
 ├── README.md
@@ -99,7 +103,7 @@ terraform/
             ├── main.tf        ← hosted zone + A record
             ├── variables.tf
             └── outputs.tf
-
+```text
 ### Bootstrap: Remote State
 
 - S3 bucket for Terraform state with versioning enabled
